@@ -1,0 +1,13 @@
+{
+    "name": "fai-minecraft-discord-bot",
+    "version": "1.0.0",
+    "description": "Discord controlled Minecraft AFK bot",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "discord.js": "^14.14.1",
+        "mineflayer": "^4.15.0"
+    }
+}
